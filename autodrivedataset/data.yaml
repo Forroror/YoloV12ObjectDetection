@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 15
+names: ['bike', 'car', 'crossing-sign', 'dashed-line', 'forwardarrow', 'leavinggap', 'leftarrow', 'pedestrian', 'railway', 'rightarrow', 'road', 'sidewalk', 'sign', 'solid-line', 'train']
+
+roboflow:
+  workspace: transportation-0bexg
+  project: autonomous-driving-without_tree_wall
+  version: 10
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/transportation-0bexg/autonomous-driving-without_tree_wall/dataset/10
